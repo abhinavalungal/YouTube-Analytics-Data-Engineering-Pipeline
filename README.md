@@ -18,7 +18,7 @@ This project aims to securely manage, streamline, and analyze structured and sem
 - **Data Ingestion** — Build a mechanism to ingest data from multiple sources (Kaggle + regional datasets).  
 - **ETL System** — Transform raw data into a clean, structured format for analytics.  
 - **Data Lake** — Centralize storage of raw, processed, and curated layers.  
-- **Scalability** — Ensure the pipeline scales as data volume grows (1M+ records daily).  
+- **Scalability** — Ensure the pipeline scales as data volume grows.  
 - **Cloud-first** — Use AWS for storage, processing, and querying.  
 - **Reporting** — Build dashboards to analyze regional trends and category performance.  
 
@@ -28,14 +28,14 @@ This project aims to securely manage, streamline, and analyze structured and sem
 - Source: **Kaggle – YouTube Trending Video Dataset**  
 - Contains statistics (CSV + JSON) on daily trending YouTube videos across 10+ regions.  
 - Features include: video title, channel, publication time, tags, views, likes, dislikes, comments, categories, and category_id (region-specific).  
-- Up to 200 trending videos per day per region, resulting in 1M+ daily records.  
+- Up to 200 trending videos per day per region.  
 
 ---
 
 ## Workflow  
 
 ### 1. Data Ingestion  
-- Collected 1M+ daily YouTube trending records across regions.  
+- Collected daily YouTube trending records across regions.  
 - Designed a batch ingestion pipeline for large-scale ingestion.  
 - Stored structured & semi-structured raw data in Amazon S3 (data lake) with partitioning for scalable queries.  
 
@@ -68,7 +68,7 @@ This project aims to securely manage, streamline, and analyze structured and sem
 ---
 
 ## Key Outcomes  
-- Processed 1M+ daily records across 10+ global regions.  
+- Processed trending data across 10+ global regions.  
 - Established a secure, partitioned data lake architecture on AWS.  
 - Delivered interactive dashboards for real-time trend analysis.  
 - Achieved 40% faster analytics turnaround with automated ETL & reporting.  

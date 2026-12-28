@@ -18,7 +18,7 @@ flowchart LR
 
 - **Loads raw files** into S3, with statistics split into one `region=` folder per country (`S3_commands.sh`).
 - **Flattens category JSON** to Parquet and registers the table in the Glue Data Catalog, from an S3-triggered Lambda (`lambda.py`).
-- **Cleans statistics** in a Glue PySpark job (`pyspark.py`): sets column types, drops null fields and writes Parquet partitioned by region. The job currently filters to Canada, Great Britain and the United States.
+- **Cleans statistics** in a Glue PySpark job (`glue_statistics_job.py`): sets column types, drops null fields and writes Parquet partitioned by region. The job currently filters to Canada, Great Britain and the United States.
 
 The cleansed tables are queried with Amazon Athena and reported in Amazon QuickSight.
 
